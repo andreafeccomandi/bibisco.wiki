@@ -1,4 +1,4 @@
-#### I have a problem opening bibisco. I got server error.
+#### 1) I have a problem opening bibisco. I got HTTP Error 500.
 
 
 
