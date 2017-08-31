@@ -12,7 +12,8 @@ When start again choose the moved directory as the directory in which bibisco st
 [[https://github.com/andreafeccomandi/bibisco/blob/master/images/welcome.jpg|Welcome page]]
 
 ​
-#### 2) I have a problem opening bibisco. I got HTTP Error 500.
+#### 2) I have a problem with the Mac version. I get this message when attempting to launch the app:
+_“Bibisco” is damaged and can’t be opened_
 
 To launch bibisco on Mac follow this instructions:
 
