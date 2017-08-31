@@ -15,10 +15,11 @@ When start again choose the moved directory as the directory in which bibisco st
 #### 2) I have a problem with the Mac version. I get this message when attempting to launch the app:
 _“Bibisco” is damaged and can’t be opened_
 
+[[https://github.com/andreafeccomandi/bibisco/blob/master/images/mac-damaged-app.png|Mac damaged app]]
+
 To launch bibisco on Mac follow this instructions:
 
 For El Capitan and previous versions, on System Preferences -> Security and Privacy, you must have "Allow apps downloaded from" set to "Anywhere.".
 
 For Sierra you have to follow these instructions: http://osxdaily.com/2016/09/27/allow-apps-from-anywhere-macos-gatekeeper/
 
-If you simply launch bibisco, you'll get this misleading error message:
