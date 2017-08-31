@@ -12,5 +12,12 @@ When start again choose the moved directory as the directory in which bibisco st
 [[https://github.com/andreafeccomandi/bibisco/blob/master/images/welcome.jpg|Welcome page]]
 
 ​
+#### 2) I have a problem opening bibisco. I got HTTP Error 500.
 
+To launch bibisco on Mac follow this instructions:
 
+For El Capitan and previous versions, on System Preferences -> Security and Privacy, you must have "Allow apps downloaded from" set to "Anywhere.".
+
+For Sierra you have to follow these instructions: http://osxdaily.com/2016/09/27/allow-apps-from-anywhere-macos-gatekeeper/
+
+If you simply launch bibisco, you'll get this misleading error message:
