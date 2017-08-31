@@ -13,7 +13,6 @@ When start again choose the moved directory as the directory in which bibisco st
 
 ​
 #### 2) I have a problem with the Mac version. I get this message when attempting to launch the app:
-_“Bibisco” is damaged and can’t be opened_
 
 [[https://github.com/andreafeccomandi/bibisco/blob/master/images/mac-damaged-app.png|Mac damaged app]]
 
