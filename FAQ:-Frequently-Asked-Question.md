@@ -22,3 +22,13 @@ For El Capitan and previous versions, on System Preferences -> Security and Priv
 
 For Sierra you have to follow these instructions: http://osxdaily.com/2016/09/27/allow-apps-from-anywhere-macos-gatekeeper/
 
+#### 3) The Bibisco executable launcher was unable to locate its companion shared library
+
+The most common reason for this message seems to be unzipping the bibisco.zip file wrongly. 
+Therefore please unzip the zipped bibisco again with a good unzip tool (like 7-zip, http://www.7-zip.org/).
+
+Also make sure that the path to the unzipped bibisco does not get very long. 
+There are cases where bibisco was unzipped into a deeply nested directory structure and that led to the same error message.
+
+If that still doesn't work, you may try launching bibisco.exe with administrative rights. 
+That should not really be necessary, but maybe your access rights are somehow broken after the re-installation of Windows.
