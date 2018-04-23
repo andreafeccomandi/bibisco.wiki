@@ -1,1 +1,7 @@
-Are the Community Edition projects compatible with Supporters edition? Can one 'upgrade' to Supporters edition later?
+#### 1) Are projects created with bibisco version 1 compatible with projects created with version 2?
+
+No. Starting from version 2.0, bibisco is based on a completely different technology (node.js) compared to version 1.0 (java), so the projects created with version 1 of bibisco are not compatible with version 2. Then, if you are at the final chapters of your book on bibisco version 1, I suggest to finish it, and go to version 2 for a new project!
+
+#### 2) Are projects created with bibisco Community Edition compatible with projects created with bibisco Supporters Edition?
+
+Yes. They are fully compatible.
