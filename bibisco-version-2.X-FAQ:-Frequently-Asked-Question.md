@@ -5,3 +5,7 @@ No. Starting from version 2.0, bibisco is based on a completely different techno
 #### 2) Are projects created with bibisco Community Edition compatible with projects created with bibisco Supporters Edition?
 
 Yes. They are fully compatible.
+
+#### 3) What are the differences between bibisco Community Edition and bibisco Supporters Edition?
+
+The complete list of differences can be found on the [bibisco website](www.bibisco.com).
