@@ -9,3 +9,9 @@ Yes. They are fully compatible.
 #### 3) What are the differences between bibisco Community Edition and bibisco Supporters Edition?
 
 The complete list of differences can be found on the [bibisco website](www.bibisco.com).
+
+#### 4) How can I set dark mode?
+
+Take a look at [this video](https://youtu.be/sqdFWhhBy2M).
+
+
