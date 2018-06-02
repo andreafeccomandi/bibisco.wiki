@@ -7,7 +7,7 @@ This error happens when you move or delete the directory in which bibisco stores
 
 Download again bibisco 1.X version from [here](https://github.com/andreafeccomandi/bibisco/releases/tag/v1.5.0) for windows and linux ore from [here](https://github.com/andreafeccomandi/bibisco/releases/tag/v1.5.0) for mac, unzip it and start again (attention!! Don't download bibisco 2.X version from official web site, because starting with version 2.0, bibisco is based on a completely different technology (node.js) compared to version 1.0 (java), so the projects realized with version 1 of bibisco are not compatible with version 2).  
 
-When start again choose the moved directory as the directory in which bibisco stores the projects.
+When start again choose the moved directory (the directory that contains __internal_bibisco_projects_db__ subdirectory) as the directory in which bibisco stores the projects.
 
 [[https://github.com/andreafeccomandi/bibisco/blob/master/images/welcome.jpg|Welcome page]]
 
