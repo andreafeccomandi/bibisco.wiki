@@ -14,4 +14,13 @@ The complete list of differences can be found on the [bibisco website](www.bibis
 
 Take a look at [this video](https://youtu.be/sqdFWhhBy2M).
 
+#### 5) When I attempt to run bibisco on Windows, it does not start due to missing node.dll error.
+
+"node.dll missing error" is a known problem related to windows operating systems and not to bibisco.
+
+On the web there are many articles (just googling "node.dll missing error") that suggest how to try to solve the problem.
+
+As you can understand, I can not take responsibility for suggesting one in particular.
+
+bibisco's users are sharing the solutions found here [here](https://github.com/andreafeccomandi/bibisco/issues/171).
 
