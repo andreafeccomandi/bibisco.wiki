@@ -24,3 +24,19 @@ As you can understand, I can not take responsibility for suggesting one in parti
 
 bibisco's users are sharing the solutions found here [here](https://github.com/andreafeccomandi/bibisco/issues/171).
 
+#### 6) When I run bibisco on Mac, bibisco crashes and report a read-only filesystem error.
+
+![Error on Mac](https://github.com/andreafeccomandi/bibisco/blob/master/images/mac_readonly_filesystem_error.png)
+
+This usually happens if you don't move bibisco.app to Application directory and you launch it from virtual volume (dmg file).
+
+![Run bibisco inside dmg](https://github.com/andreafeccomandi/bibisco/blob/master/images/mac_launch_inside_dmg_archive.jpg)
+
+To solve this you have to simply move the bibisco.app to Application directory using bibisco installer or the Finder (NOT the terminal).
+
+This is due to App Translocation and these links should help you to better understand:
+
+https://lapcatsoftware.com/articles/app-translocation.html
+
+http://krypted.com/mac-security/app-translocation-services-os-x-10-12/
+
