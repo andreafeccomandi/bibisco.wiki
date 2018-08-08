@@ -40,3 +40,20 @@ https://lapcatsoftware.com/articles/app-translocation.html
 
 http://krypted.com/mac-security/app-translocation-services-os-x-10-12/
 
+#### 7) On Ubuntu 18.04 bibisco 2 not start. After downloading I extracted the files and tried to start the Bibisco executable: nothing happens. 
+
+Linux 18.04 LTS missing a library needed by bibisco: `libgconf2-4`.
+
+So, to run bibisco on Linux 18.04 LTS you have to install this library; from the terminal, you have to launch this command:
+
+`sudo apt -y install libgconf2-4`
+
+#### 8) I've downloaded bibisco Supporters Edition on my PC/Mac. How can I download it on another PC/Mac?
+
+After buying bibisco, you should have received an email like this:
+
+![email purchase](https://github.com/andreafeccomandi/bibisco/blob/master/images/email-purchase.png)
+
+Now, you have to press the button View Product; the button takes you to a page where you can download again the application:
+
+![download page](https://github.com/andreafeccomandi/bibisco/blob/master/images/download-page.png)
