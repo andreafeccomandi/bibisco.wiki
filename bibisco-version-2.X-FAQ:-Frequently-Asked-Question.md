@@ -50,7 +50,7 @@ So, to run bibisco on Linux 18.04 LTS you have to install this library; from the
 
 #### 8) I've downloaded bibisco Supporters Edition on my PC/Mac. How can I download it on another PC/Mac?
 
-After buying bibisco, you should have received an email like this:
+After buying bibisco, you should have received an email like this (if you can't find it check the spam folder):
 
 ![email purchase](https://github.com/andreafeccomandi/bibisco/blob/master/images/email-purchase.png)
 
