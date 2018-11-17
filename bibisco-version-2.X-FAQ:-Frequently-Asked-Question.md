@@ -48,7 +48,7 @@ So, to run bibisco on Linux 18.04 LTS you have to install this library; from the
 
 `sudo apt -y install libgconf2-4`
 
-#### 8) I've downloaded bibisco Supporters Edition on my PC/Mac. How can I download it on another PC/Mac?
+#### 8) I've downloaded bibisco Supporters Edition on my PC/Mac. How can I download it again? How can I download it on another PC/Mac? 
 
 After buying bibisco, you should have received an email like this (if you can't find it check the spam folder):
 
@@ -57,3 +57,13 @@ After buying bibisco, you should have received an email like this (if you can't 
 Now, you have to press the button View Product; the button takes you to a page where you can download again the application:
 
 ![download page](https://github.com/andreafeccomandi/bibisco/blob/master/images/download-page.png)
+
+#### 9) How can I save projects on a cloud drive, DropBox or Google Drive for example?
+
+To save your projects on a cloud drive, Dropbox or Google Drive for example, you simply have to choose as bibisco projects directory, a directory on your PC or Mac that is synchronized with Dropbox or Google Drive.
+
+You choose the bibisco projects directory when you first launch bibisco and you can change it from the settings menu.
+ 
+![settings page](https://github.com/andreafeccomandi/bibisco/blob/master/images/settings_button.jpg)
+
+![start page](https://github.com/andreafeccomandi/bibisco/blob/master/images/settings_page.jpg)
