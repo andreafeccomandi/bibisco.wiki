@@ -67,3 +67,40 @@ You choose the bibisco projects directory when you first launch bibisco and you 
 ![settings page](https://github.com/andreafeccomandi/bibisco/blob/master/images/settings_button.jpg)
 
 ![start page](https://github.com/andreafeccomandi/bibisco/blob/master/images/settings_page.jpg)
+
+#### 10) My projects seem to have disappeared. What can I do?
+
+First of all, let's see how bibisco organizes the projects.
+
+All projects are saved in the bibisco projects directory; you choose the bibisco projects directory when you first launch bibisco and you can change it from the settings menu.
+
+The projects directory has this structure:
+
+![bibisco folder structure](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-folder-structure.jpg)
+
+* **projects directory** (purple arrow): is the projects directory you choose.
+* **\_internal_bibisco2_projects_db\_** (green arrow) is the parent directory of all projects.
+* **backup** (red arrow): is a backup directory where, _every time bibisco starts_, every project is exported as archive (file with extension .bibisco2). Each archive file has a significant name: _title of the project_ (red line) _ _identifier of the project_ (blu line) _ _timestamp of backup_ in the form YEAR_MONTH_DAY_HOURS_MINUTES_SECONDS (green line).
+
+![bibisco backup folder structure](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-backup-folder-structure.jpg)
+
+* **other directories** (blu arrow): specific project directory that contains a JSON file (red arrow) that is the project file and images directory (blu arrow) that contains the images of the project.
+
+![bibisco project folder structure](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-project-folder-structure.jpg)
+
+To restore the work, the project directory, of course, must be present on the PC. If it is present:
+
+1.  Verify in the _Settings_ -> _Directory of the projects_ that the directory is correct: it has to be the project directory (the directory indicated with the purple arrow in the previous image).
+
+![bibisco home settings](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-home-settings.jpg)
+![bibisco settings](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-settings.jpg)
+
+2. If the pointing is correct and the projects still do not appear in the list of projects, import them individually as archive, selecting them from the backup directory.
+
+![bibisco home import project](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-home-import-project.jpg)
+![bibisco import project](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-import-project.jpg)
+
+Ok, but why did it happen? Bearing in mind that the bibisco **never** deletes the project directory, the most common causes are:
+1. The bibisco projects directory has been moved.
+2. The bibisco projects directory has been renamed.
+3. A new version of the bibisco has been downloaded to the computer and the bibisco projects directory has not been configured correctly.
