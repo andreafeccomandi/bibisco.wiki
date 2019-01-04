@@ -88,17 +88,19 @@ The projects directory has this structure:
 
 ![bibisco project folder structure](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-project-folder-structure.jpg)
 
-To restore the work, the project directory, of course, must be present on the PC. If it is present:
+To restore the work, if the project directory is present on the computer:
 
 1.  Verify in the _Settings_ -> _Directory of the projects_ that the directory is correct: it has to be the project directory (the directory indicated with the purple arrow in the previous image).
 
 ![bibisco home settings](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-home-settings.jpg)
 ![bibisco settings](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-settings.jpg)
 
-2. If the pointing is correct and the projects still do not appear in the list of projects, import them individually as archive, selecting them from the backup directory.
+2. [[|import_project]]If the pointing is correct and the projects still do not appear in the list of projects, import them individually as archive, selecting them from the backup directory.
 
 ![bibisco home import project](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-home-import-project.jpg)
 ![bibisco import project](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-import-project.jpg)
+
+If the projects directory is not present in the computer and you have a backup archive file you can import it as indicated in the previous [point 2](import_project).
 
 Ok, but why did it happen? Bearing in mind that the bibisco **never** deletes the project directory, the most common causes are:
 1. The bibisco projects directory has been moved.
