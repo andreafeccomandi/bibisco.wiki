@@ -80,17 +80,17 @@ The projects directory has this structure:
 
 * **projects directory** (purple arrow): is the projects directory you choose.
 * **\_internal_bibisco2_projects_db\_** (green arrow) is the parent directory of all projects.
-* **backup** (red arrow): is a backup directory where, _every time bibisco starts_, every project is exported as archive (file with extension .bibisco2). Each archive file has a significant name: _title of the project_ (red line) _ _identifier of the project_ (blu line) _ _timestamp of backup_ in the form YEAR_MONTH_DAY_HOURS_MINUTES_SECONDS (green line).
+* **backup** (red arrow): is a backup directory where, _every time bibisco starts_, every project is exported as archive (file with extension .bibisco2). Each archive file has a significant name: _title of the project_ (red line) _ _identifier of the project_ (blue line) _ _timestamp of backup_ in the form YEAR_MONTH_DAY_HOURS_MINUTES_SECONDS (green line).
 
 ![bibisco backup folder structure](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-backup-folder-structure.jpg)
 
-* **other directories** (blu arrow): specific project directory that contains a JSON file (red arrow) that is the project file and images directory (blu arrow) that contains the images of the project.
+* **other directories** (blue arrow): specific project directory that contains a JSON file (red arrow) that is the project file and images directory (blue arrow) that contains the images of the project.
 
 ![bibisco project folder structure](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-project-folder-structure.jpg)
 
 To restore the work, if the project directory is present on the computer:
 
-1.  Verify in the _Settings_ -> _Directory of the projects_ that the directory is correct: it has to be the project directory (the directory indicated with the purple arrow in the previous image).
+1.  Verify in the _Settings_ -> _Directory of the projects_ that the directory is correct: it has to be the projects directory (the directory indicated with the purple arrow in the previous image).
 
 ![bibisco home settings](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-home-settings.jpg)
 ![bibisco settings](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-settings.jpg)
