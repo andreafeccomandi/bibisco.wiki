@@ -76,7 +76,7 @@ All projects are saved in the bibisco projects directory; you choose the bibisco
 
 The projects directory has this structure:
 
-![bibisco folder structure](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-folder-structure.jpg)
+![bibisco folder structure](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-folder-structure.png)
 
 * **projects directory** (purple arrow): is the projects directory you choose.
 * **\_internal_bibisco2_projects_db\_** (green arrow) is the parent directory of all projects.
@@ -86,7 +86,7 @@ The projects directory has this structure:
 
 * **other directories** (blue arrow): specific project directory that contains a JSON file (red arrow) that is the project file and images directory (blue arrow) that contains the images of the project.
 
-![bibisco project folder structure](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-project-folder-structure.jpg)
+![bibisco project folder structure](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-project-folder-structure.png)
 
 To restore the work, if the project directory is present on the computer:
 
