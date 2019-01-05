@@ -92,13 +92,13 @@ To restore the work, if the project directory is present on the computer:
 
 1.  Verify in the _Settings_ -> _Directory of the projects_ that the directory is correct: it has to be the projects directory (the directory indicated with the purple arrow in the previous image).
 
-![bibisco home settings](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-home-settings.jpg)
-![bibisco settings](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-settings.jpg)
+![bibisco home settings](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-home-settings.png)
+![bibisco settings](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-settings.png)
 
 2. If the pointing is correct and the projects still do not appear in the list of projects, import them individually as archive, selecting them from the backup directory.
 
-![bibisco home import project](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-home-import-project.jpg)
-![bibisco import project](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-import-project.jpg)
+![bibisco home import project](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-home-import-project.png)
+![bibisco import project](https://github.com/andreafeccomandi/bibisco/blob/master/images/bibisco-import-project.png)
 
 If the projects directory is not present in the computer and you have a backup archive file (.bibisco2) you can import it as indicated in the previous point 2).
 
