@@ -8,6 +8,14 @@ Yes. They are fully compatible.
 
 When launching the Bibisco Supporters Edition for the first time, you have simply to select the directory that was previously selected in the Community Edition as a project directory.
 
+![welcome project directory](https://github.com/andreafeccomandi/bibisco/blob/master/images/welcome-project-directory.jpg)
+
+You can read your actual project directory from the settings menu:
+ 
+![settings page](https://github.com/andreafeccomandi/bibisco/blob/master/images/settings_button.jpg)
+
+![start page](https://github.com/andreafeccomandi/bibisco/blob/master/images/settings_page.jpg)
+
 #### 3) What are the differences between bibisco Community Edition and bibisco Supporters Edition?
 
 The complete list of differences can be found on the [bibisco website](www.bibisco.com).
