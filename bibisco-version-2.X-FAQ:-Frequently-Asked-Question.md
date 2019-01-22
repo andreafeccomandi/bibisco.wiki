@@ -6,6 +6,8 @@ No. Starting from version 2.0, bibisco is based on a completely different techno
 
 Yes. They are fully compatible.
 
+When launching the Bibisco Supporters Edition for the first time, you have simply to select the directory that was previously selected in the Community Edition as a project directory.
+
 #### 3) What are the differences between bibisco Community Edition and bibisco Supporters Edition?
 
 The complete list of differences can be found on the [bibisco website](www.bibisco.com).
